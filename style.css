@@ -1,0 +1,219 @@
+
+/* =========================
+   GLOBAL BACKGROUND
+========================= */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  padding: 40px;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* =========================
+   MAIN APP CARD (GLASS STYLE)
+========================= */
+.app {
+  width: 100%;
+  max-width: 520px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  border-radius: 18px;
+  padding: 25px;
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+
+  color: white;
+}
+
+/* Title */
+.app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   INPUT SECTION
+========================= */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+
+  font-size: 1rem;
+}
+
+/* Add button */
+#add-btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+#add-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   FILTER BUTTONS
+========================= */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+.filters button:hover {
+  background: rgba(255,255,255,0.35);
+  transform: translateY(-2px);
+}
+
+.filters button.active {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: #000;
+  font-weight: bold;
+}
+
+/* =========================
+   TODO LIST ITEMS
+========================= */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 14px;
+  margin-bottom: 10px;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(8px);
+
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+  background: rgba(255,255,255,0.25);
+}
+
+/* Completed task */
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.actions button {
+  border: none;
+  cursor: pointer;
+
+  margin-left: 6px;
+  padding: 6px 8px;
+
+  border-radius: 8px;
+
+  transition: all 0.3s ease;
+}
+
+/* Toggle */
+.actions .toggle {
+  background: #00d4ff;
+  color: white;
+}
+
+.actions .toggle:hover {
+  background: #00aacc;
+  transform: scale(1.1);
+}
+
+/* Edit */
+.actions .edit {
+  background: #ffcc00;
+}
+
+.actions .edit:hover {
+  background: #ffb300;
+  transform: scale(1.1);
+}
+
+/* Delete */
+.actions .delete {
+  background: #ff4b5c;
+  color: white;
+}
+
+.actions .delete:hover {
+  background: #e60023;
+  transform: scale(1.1);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  #add-btn {
+    width: 100%;
+  }
+}
